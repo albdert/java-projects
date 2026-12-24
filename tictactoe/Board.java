@@ -8,9 +8,19 @@ public class Board {
     public Board(int dim) {
         this.dim = dim;
         board = new char[dim][dim];
+
+        for (int i=0; i<3; i++) {
+            for (int j=0; j<3; j++) {
+                board[i][j] = ' ';
+            }
+        }
     }
 
-    public boolean cellEmpty(int x, int y) {
+    public char getCell(int x, int y) {
+        return this.board[x][y];
+    }
+
+    public boolean moveValid(int x, int y) {
         // sjekk grenser
         if (x>dim || x<0) { return false; }
         if (y>dim || y<0) { return false; }

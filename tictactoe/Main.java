@@ -3,6 +3,8 @@ package tictactoe;
 // entrypoint
 public class Main {
     public static void main() {
-        //gjør noe her
+        // start gameloop
+        Game game = new Game();
+        game.gameLoop();
     }
 }
